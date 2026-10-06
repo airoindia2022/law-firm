@@ -237,7 +237,7 @@ const Navbar = () => {
                                             className="w-full h-full object-contain brightness-0 invert"
                                         />
                                     </div>
-                                    <span className="font-bold text-slate-900 tracking-widest text-base">Integrity Legal Center</span>
+                                    <span className="font-bold text-slate-900 tracking-wider text-sm leading-tight">Integrity Legal Center</span>
                                 </Link>
                                 <button
                                     onClick={() => setIsOpen(false)}

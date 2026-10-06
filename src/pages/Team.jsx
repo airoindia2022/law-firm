@@ -349,27 +349,27 @@ const Team = () => {
                                     Our award-winning partners are ready to bring global precision to your most complex legal challenges.
                                 </p>
                                 <div className="flex flex-col sm:flex-row flex-wrap gap-4 md:gap-6">
-                                    <Link to="/contact" className="px-10 py-5 bg-brand hover:bg-brand-light text-white text-[0.8125rem] font-bold uppercase tracking-[0.3em] rounded-full transition-all flex items-center justify-center gap-3 group shadow-premium-btn w-full sm:w-auto">
+                                    <Link to="/contact" className="px-6 py-4 sm:px-10 sm:py-5 bg-brand hover:bg-brand-light text-white text-[0.75rem] sm:text-[0.8125rem] font-bold uppercase tracking-[0.3em] rounded-full transition-all flex items-center justify-center gap-3 group shadow-premium-btn w-full sm:w-auto">
                                         Partner Collaboration
                                         <ChevronRight className="w-4 h-4 group-hover:translate-x-2 transition-transform" />
                                     </Link>
-                                    <Link to="/practice-areas" className="px-10 py-5 bg-white/5 hover:bg-white/10 text-white text-[0.8125rem] font-bold uppercase tracking-[0.3em] rounded-full transition-all border border-white/10 backdrop-blur-sm flex items-center justify-center w-full sm:w-auto">
+                                    <Link to="/practice-areas" className="px-6 py-4 sm:px-10 sm:py-5 bg-white/5 hover:bg-white/10 text-white text-[0.75rem] sm:text-[0.8125rem] font-bold uppercase tracking-[0.3em] rounded-full transition-all border border-white/10 backdrop-blur-sm flex items-center justify-center w-full sm:w-auto">
                                         Explore Practices
                                     </Link>
                                 </div>
                             </div>
 
-                            <div className="grid grid-cols-2 gap-6">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                                 {[
                                     { label: 'Pan-India', sub: 'Hub Coverage', icon: Globe },
                                     { label: '25+', sub: 'Jurisdictions', icon: Target },
                                     { label: 'Full', sub: 'Service Advisory', icon: Briefcase },
                                     { label: 'Elite', sub: 'Recognition', icon: Star }
                                 ].map((badge, i) => (
-                                    <div key={i} className="p-8 bg-white/5 border border-white/10 rounded-[2.5rem] backdrop-blur-md hover:bg-white/10 transition-all group">
+                                    <div key={i} className="p-6 sm:p-8 bg-white/5 border border-white/10 rounded-[2.5rem] backdrop-blur-md hover:bg-white/10 transition-all group">
                                         <badge.icon className="w-6 h-6 text-brand mb-4 group-hover:scale-110 transition-transform" />
-                                        <h4 className="font-bold text-2xl mb-1">{badge.label}</h4>
-                                        <p className="text-white/40 text-[0.6875rem] uppercase tracking-[0.3em] font-bold">{badge.sub}</p>
+                                        <h4 className="font-bold text-xl sm:text-2xl mb-1">{badge.label}</h4>
+                                        <p className="text-white/40 text-[0.6rem] sm:text-[0.6875rem] uppercase tracking-[0.3em] font-bold">{badge.sub}</p>
                                     </div>
                                 ))}
                             </div>

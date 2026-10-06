@@ -177,17 +177,17 @@ const Newsletters = () => {
                                 </p>
                             </div>
 
-                            <div className="grid grid-cols-2 gap-6">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                                 {[
                                     { label: 'Strategic', sub: 'Insights', icon: BarChart3 },
                                     { label: 'Real-time', sub: 'Updates', icon: Zap },
                                     { label: 'Expert', sub: 'Analysis', icon: ShieldCheck },
                                     { label: 'Global', sub: 'Scoping', icon: Globe2 }
                                 ].map((badge, i) => (
-                                    <div key={i} className="p-8 bg-white/5 border border-white/10 rounded-[2rem] backdrop-blur-md group hover:bg-white/10 transition-all duration-500">
+                                    <div key={i} className="p-6 sm:p-8 bg-white/5 border border-white/10 rounded-[2rem] backdrop-blur-md group hover:bg-white/10 transition-all duration-500">
                                         <badge.icon className="h-6 w-6 text-brand mb-4 opacity-80 group-hover:scale-110 group-hover:opacity-100 transition-all" />
-                                        <h4 className="font-bold text-2xl mb-1 text-white">{badge.label}</h4>
-                                        <p className="text-white/50 text-[0.75rem] uppercase tracking-[0.2em] font-bold">{badge.sub}</p>
+                                        <h4 className="font-bold text-xl sm:text-2xl mb-1 text-white">{badge.label}</h4>
+                                        <p className="text-white/50 text-[0.65rem] sm:text-[0.75rem] uppercase tracking-[0.2em] font-bold">{badge.sub}</p>
                                     </div>
                                 ))}
                             </div>

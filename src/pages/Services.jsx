@@ -119,36 +119,36 @@ const Services = () => {
                 </div>
 
                 {/* Integration with external or internal links section */}
-                <div className="mt-32 p-12 rounded-[3rem] bg-text-main text-white relative overflow-hidden">
+                <div className="mt-32 p-6 sm:p-12 rounded-[2rem] sm:rounded-[3rem] bg-text-main text-white relative overflow-hidden">
                     <div className="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-brand/20 to-transparent opacity-50"></div>
-                    <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                    <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-16 items-center">
                         <div>
-                            <h2 className="text-4xl md:text-5xl font-bold font-display leading-tight mb-8">
+                            <h2 className="text-4xl md:text-5xl font-bold font-display leading-tight mb-6 sm:mb-8">
                                 Need Specialized <br /><span className="text-brand">Assistance?</span>
                             </h2>
-                            <p className="text-white/70 text-xl leading-relaxed mb-10">
+                            <p className="text-white/70 text-lg sm:text-xl leading-relaxed mb-8 sm:mb-10">
                                 Our legal experts are ready to guide you through any complex legal landscape. Reach out for a consultation.
                             </p>
-                            <div className="flex flex-wrap gap-4">
-                                <Link to="/contact" className="px-8 py-4 bg-brand text-white rounded-full font-bold hover:bg-brand-dark transition-all duration-300 shadow-lg shadow-brand/20">
+                            <div className="flex flex-col sm:flex-row flex-wrap gap-4">
+                                <Link to="/contact" className="w-full sm:w-auto text-center px-6 py-4 sm:px-8 sm:py-4 bg-brand text-white rounded-full font-bold hover:bg-brand-dark transition-all duration-300 shadow-lg shadow-brand/20">
                                     Contact Us Today
                                 </Link>
-                                <Link to="/team" className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-full font-bold transition-all duration-300 backdrop-blur-sm">
+                                <Link to="/team" className="w-full sm:w-auto text-center px-6 py-4 sm:px-8 sm:py-4 bg-white/10 hover:bg-white/20 text-white border border-white/20 rounded-full font-bold transition-all duration-300 backdrop-blur-sm">
                                     Speak to the Team
                                 </Link>
                             </div>
                         </div>
-                        <div className="grid grid-cols-2 gap-6">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                             {[
                                 { title: 'Fast Results', icon: Clock, value: 'Rapid' },
                                 { title: 'Legal Ethics', icon: Shield, value: 'Ethical' },
                                 { title: 'Top Ranked', icon: Award, value: 'Top 1% ' },
                                 { title: 'Global Reach', icon: Users, value: 'Global' }
                             ].map((stat, i) => (
-                                <div key={i} className="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                                    <stat.icon className="h-8 w-8 text-brand mb-4" />
-                                    <h4 className="font-bold text-xl mb-1">{stat.value}</h4>
-                                    <p className="text-white/50 text-sm">{stat.title}</p>
+                                <div key={i} className="p-5 sm:p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                                    <stat.icon className="h-6 w-6 sm:h-8 sm:w-8 text-brand mb-3 sm:mb-4" />
+                                    <h4 className="font-bold text-lg sm:text-xl mb-1">{stat.value}</h4>
+                                    <p className="text-white/50 text-xs sm:text-sm">{stat.title}</p>
                                 </div>
                             ))}
                         </div>
